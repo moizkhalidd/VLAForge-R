@@ -1,0 +1,14 @@
+OPEN ANACONDA PROMPT
+
+conda activate vlaforge
+cd C:\Users\HP\Desktop\VLAForge-main
+
+
+python run_stress.py --views orig
+python analyze_results.py
+
+
+streamlit run app/app.py
+
+python test_cpu.py
+
