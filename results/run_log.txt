@@ -1,0 +1,20 @@
+[2026-12-02 17:30:00] subset dataset/dataset_json_small/Celeb-DF-v2.json: 160 frames, 20 videos (80 real / 80 fake frames)
+[2026-12-02 17:30:00] to run: 7 condition-views x 160 frames = 1120 forward passes
+[2026-12-02 17:30:00] loading model 'Baseline VLAForge' (takes a minute or two on CPU) ...
+[2026-12-02 17:30:10] model loaded in 10.2s on cpu
+[2026-12-02 17:30:10] reading frames ...
+[2026-12-02 17:30:11] [1/7] starting clean (orig)
+[2026-12-02 17:42:44] [1/7] clean        orig done in 12.5 min (4.71 s/frame) | ~75 min left
+[2026-12-02 17:42:44] [2/7] starting jpeg_q30 (orig)
+[2026-12-02 17:56:28] [2/7] jpeg_q30     orig done in 13.7 min (5.15 s/frame) | ~69 min left
+[2026-12-02 17:56:29] [3/7] starting down_x0.35 (orig)
+[2026-12-02 18:10:45] [3/7] down_x0.35   orig done in 14.3 min (5.36 s/frame) | ~57 min left
+[2026-12-02 18:10:46] [4/7] starting blur_s2 (orig)
+[2026-12-02 18:25:18] [4/7] blur_s2      orig done in 14.5 min (5.45 s/frame) | ~44 min left
+[2026-12-02 18:25:19] [5/7] starting noise_s15 (orig)
+[2026-12-02 18:40:02] [5/7] noise_s15    orig done in 14.7 min (5.53 s/frame) | ~29 min left
+[2026-12-02 18:40:03] [6/7] starting bright_+60 (orig)
+[2026-12-02 18:54:43] [6/7] bright_+60   orig done in 14.7 min (5.50 s/frame) | ~15 min left
+[2026-12-02 18:54:44] [7/7] starting occl_30 (orig)
+[2026-12-02 19:09:27] [7/7] occl_30      orig done in 14.7 min (5.53 s/frame) | ~0 min left
+[2026-12-02 19:09:27] all done. Next: python analyze_results.py

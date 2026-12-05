@@ -1,0 +1,51 @@
+{
+  "json": "dataset/dataset_json_small/Celeb-DF-v2.json",
+  "model": "Baseline VLAForge",
+  "n_frames": 160,
+  "n_videos": 20,
+  "quality_names": [
+    "q_sharp",
+    "q_hf",
+    "q_noise",
+    "q_block",
+    "q_bright",
+    "q_contrast",
+    "q_flat"
+  ],
+  "conditions": {
+    "clean": null,
+    "jpeg_q30": [
+      "JPEG compression",
+      30
+    ],
+    "down_x0.35": [
+      "Downscale",
+      0.35
+    ],
+    "blur_s2": [
+      "Gaussian blur",
+      2.0
+    ],
+    "noise_s15": [
+      "Gaussian noise",
+      15
+    ],
+    "bright_+60": [
+      "Brightness",
+      60
+    ],
+    "occl_30": [
+      "Occlusion patch",
+      0.3
+    ]
+  },
+  "seconds": {
+    "clean__orig": 752.9,
+    "jpeg_q30__orig": 824.8,
+    "down_x0.35__orig": 857.0,
+    "blur_s2__orig": 872.6,
+    "noise_s15__orig": 884.2,
+    "bright_+60__orig": 880.7,
+    "occl_30__orig": 884.3
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "reweighted_fusion_temporal_smoothing",
+  "alpha": 1.0,
+  "window": 1,
+  "tta_flip": false,
+  "video_aggregation": "mean",
+  "note": "alpha = weight on the global branch s_g (paper: 0.5); chosen on clean data only"
+}
